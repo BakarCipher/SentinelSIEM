@@ -1,0 +1,7 @@
+[
+  {"record_id":"portfolio-001","hostname":"demo-linux","source_ip":"192.0.2.10","username":"demo-user","category":"authentication","action":"login","outcome":"failure","severity":"low","message":"Synthetic demo · authentication failed (1)"},
+  {"record_id":"portfolio-002","hostname":"demo-linux","source_ip":"192.0.2.10","username":"demo-user","category":"authentication","action":"login","outcome":"failure","severity":"low","message":"Synthetic demo · authentication failed (2)"},
+  {"record_id":"portfolio-003","hostname":"demo-linux","source_ip":"192.0.2.10","username":"demo-user","category":"authentication","action":"login","outcome":"failure","severity":"low","message":"Synthetic demo · authentication failed (3)"},
+  {"record_id":"portfolio-004","hostname":"demo-linux","source_ip":"192.0.2.10","username":"demo-user","category":"authentication","action":"login","outcome":"failure","severity":"low","message":"Synthetic demo · authentication failed (4)"},
+  {"record_id":"portfolio-005","hostname":"demo-linux","source_ip":"192.0.2.10","username":"demo-user","category":"authentication","action":"login","outcome":"failure","severity":"low","message":"Synthetic demo · authentication failed (5)"}
+]
